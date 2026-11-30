@@ -25,6 +25,7 @@ https://github.com/openSUSE/open-build-service/issues/17958
 
 
 # easy: 
+https://issues.apache.org/jira/browse/CASSANDRA-21888
 
 # medium: 
 
