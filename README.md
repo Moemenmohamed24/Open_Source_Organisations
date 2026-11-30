@@ -22,9 +22,15 @@ https://github.com/openSUSE/open-build-service/issues/17958
 <-------------------------------------------------------------------------------------->
 # pirority of issues:
 
-1	HDDS-16830	    Ozone
 
-2	HDDS-17553	    Ozone
+
+# easy: 
+
+# medium: 
+
+# Hard:
+
+1	HDDS-16830	    Ozone
 
 3	CASSANDRA-21888	 Cassandra
 
@@ -45,7 +51,5 @@ https://github.com/openSUSE/open-build-service/issues/17958
 11	HDDS-17729	  Ozone
 
 12	CASSANDRA-21909	  Cassandra
-
-13	HDDS-16732	  Ozone
 
 14	HDDS-17882	  Ozone
