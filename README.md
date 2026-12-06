@@ -57,3 +57,16 @@ https://issues.apache.org/jira/browse/CASSANDRA-21888
 
 # ceph: 
 
+83752
+
+80786
+
+83774	
+
+83771	
+
+82411	
+
+82411
+
+82342
