@@ -51,9 +51,9 @@ https://issues.apache.org/jira/browse/CASSANDRA-21888
 
 11	HDDS-17729	  Ozone
 
-
-# ceph: 
-
 12	CASSANDRA-21909	  Cassandra
 
 14	HDDS-17882	  Ozone
+
+# ceph: 
+
