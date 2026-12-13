@@ -61,6 +61,10 @@ https://issues.apache.org/jira/browse/CASSANDRA-21888
 7. #83774
 8. #75869
 
+https://tracker.ceph.com/issues/81667#change-376227 
 
+https://github.com/ceph/ceph/pull/74117 (PR)
+
+https://tracker.ceph.com/issues/83752
 
 
