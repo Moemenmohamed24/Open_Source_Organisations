@@ -68,3 +68,5 @@ https://github.com/ceph/ceph/pull/74117 (PR)
 https://tracker.ceph.com/issues/83752
 
 
+# cassandra:
+https://github.com/apache/cassandra/pull/5527
