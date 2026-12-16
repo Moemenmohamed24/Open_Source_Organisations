@@ -61,10 +61,13 @@ https://issues.apache.org/jira/browse/CASSANDRA-21888
 
 https://tracker.ceph.com/issues/81667#change-376227 
 
-https://github.com/ceph/ceph/pull/74117 (PR)
+https://github.com/ceph/ceph/pull/74117 (PR) group 
+
+https://github.com/ceph/ceph/pull/75351#issuecomment-7706847939 users
 
 https://tracker.ceph.com/issues/83752
 
+https://github.com/ceph/ceph/pull/75458 (PR)  of 83752
 
 # cassandra:
 https://github.com/apache/cassandra/pull/5527
