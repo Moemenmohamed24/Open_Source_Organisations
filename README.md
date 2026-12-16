@@ -63,7 +63,7 @@ https://tracker.ceph.com/issues/81667#change-376227
 
 https://github.com/ceph/ceph/pull/74117 (PR) group 
 
-https://github.com/ceph/ceph/pull/75351#issuecomment-7706847939 users
+https://github.com/ceph/ceph/pull/75351#issuecomment-7706847939 (PR) users
 
 https://tracker.ceph.com/issues/83752
 
