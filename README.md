@@ -19,35 +19,19 @@ https://github.com/openSUSE/open-build-service/issues/17958
 
 
 # easy: 
-https://issues.apache.org/jira/browse/CASSANDRA-21888
-
-# medium: 
-
-# Hard:
-
-1	HDDS-16830	    Ozone
-
-3	CASSANDRA-21888	 Cassandra
-
-4	HDDS-16743   	Ozone
-
-5	CASSANDRA-14380	  Cassandra
-
-6	CASSANDRA-13810 	Cassandra
-
-7	HDDS-16851 	  Ozone
-
-8	HDDS-17447   	Ozone
-
-9	CASSANDRA-14840	  Cassandra
-
-10	HDDS-17730   	Ozone
-
-11	HDDS-17729	  Ozone
-
-12	CASSANDRA-21909	  Cassandra
-
-14	HDDS-17882	  Ozone
+1. CASSANDRA-21060
+2. HDDS-16651
+3. KAFKA-21011
+4. CASSANDRA-19912
+5. KAFKA-21840
+6. HDDS-18002
+7. HDDS-17389
+8. HDDS-18120
+9. CASSANDRA-21946
+10. HDDS-17390
+11. HDDS-17201
+12. KAFKA-21323
+13. KAFKA-21421
 
 # ceph: 
 1. #83752
