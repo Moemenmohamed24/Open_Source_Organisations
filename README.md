@@ -34,7 +34,6 @@ https://github.com/openSUSE/open-build-service/issues/17958
 13. KAFKA-21421
 
 # ceph: 
-1. #83752
 2. #82326
 3. #82342
 4. #80786
