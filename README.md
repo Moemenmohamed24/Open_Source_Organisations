@@ -35,7 +35,6 @@ https://github.com/openSUSE/open-build-service/issues/17958
 
 # ceph: 
 2. #82326
-3. #82342
 4. #80786
 5. #83771
 6. #82411
