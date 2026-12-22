@@ -41,6 +41,7 @@ https://github.com/openSUSE/open-build-service/issues/17958
 7. #83774
 8. #75869
 
+
 https://tracker.ceph.com/issues/81667#change-376227 
 
 https://github.com/ceph/ceph/pull/74117 (PR) group 
@@ -51,9 +52,16 @@ https://tracker.ceph.com/issues/83752
 
 https://github.com/ceph/ceph/pull/75458 (PR)  of 83752
 
+
+https://tracker.ceph.com/issues/80786 (issue)
+
 # cassandra:
 https://github.com/apache/cassandra/pull/5527
 
+https://issues.apache.org/jira/browse/CASSANDRA-19912 (issue)
 # kafka:
-https://github.com/apache/kafka/pull/24765
+https://github.com/apache/kafka/pull/24765 
 
+
+# Azone:
+https://issues.apache.org/jira/browse/HDDS-16651 (issue)
