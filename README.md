@@ -21,24 +21,24 @@ https://github.com/openSUSE/open-build-service/issues/17958
 # easy: 
 1. CASSANDRA-21060
 2. HDDS-16651
-3. KAFKA-21011
+3. KAFKA-21011 no
 4. CASSANDRA-19912
 5. KAFKA-21840
 6. HDDS-18002
 7. HDDS-17389
-8. HDDS-18120
+8. HDDS-18120 no
 9. CASSANDRA-21946
-10. HDDS-17390
-11. HDDS-17201
-12. KAFKA-21323
-13. KAFKA-21421
+10. HDDS-17390 good
+11. HDDS-17201 good
+12. KAFKA-21323 good
+13. KAFKA-21421 good
 
 # ceph: 
 2. #82326
 4. #80786
-5. #83771
-6. #82411
-7. #83774
+83771
+82411
+83774
 8. #75869
 
 
@@ -54,7 +54,7 @@ https://github.com/ceph/ceph/pull/75458 (PR)  of 83752
 
 
 https://tracker.ceph.com/issues/80786 (issue)
-
+https://tracker.ceph.com/issues/75869  (issue)
 # cassandra:
 https://github.com/apache/cassandra/pull/5527
 
