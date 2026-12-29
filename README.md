@@ -41,7 +41,6 @@ https://github.com/openSUSE/open-build-service/issues/17958
 22. KAFKA-14245
 23.  Kafka — KAFKA-21673
 24.   Kafka — KAFKA-21725
-25.    Kafka — KAFKA-21725
 26. Cassandra — CASSANDRA-19047
 27.  Ozone — HDDS-17805
 
