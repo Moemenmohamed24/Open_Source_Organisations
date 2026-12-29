@@ -30,19 +30,21 @@ https://github.com/openSUSE/open-build-service/issues/17958
 9. CASSANDRA-21946
 11. HDDS-17201 good
 13. KAFKA-21421
-14. --------------------------------------------new----------------------
-15. KAFKA-21569 no
+14. 15. KAFKA-21569 no
 16. HDDS-18164 no
-17. KAFKA-21922
-18. HDDS-18165
-19. KAFKA-15397
-20. KAFKA-13978
-21. KAFKA-16693
-22. KAFKA-14245
-23.  Kafka — KAFKA-21673
+17. Kafka — KAFKA-21673 no
+18. HDDS-18165 no
+--------------------------------------------new----------------------
+19. KAFKA-21922
+20. KAFKA-15397
+21. KAFKA-13978
+22. KAFKA-16693
+23. KAFKA-14245
 24.   Kafka — KAFKA-21725
 26. Cassandra — CASSANDRA-19047
 27.  Ozone — HDDS-17805
+28.  HDDS-17322 good easy
+29.  HDDS-17362  good easy
 
 # ceph: 
 2. #82326
