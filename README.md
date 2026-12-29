@@ -32,7 +32,7 @@ https://github.com/openSUSE/open-build-service/issues/17958
 13. KAFKA-21421
 14. --------------------------------------------new----------------------
 15. KAFKA-21569
-16. HDDS-18164
+16. HDDS-18164 no
 17. KAFKA-21922
 18. HDDS-18165
 19. KAFKA-15397
